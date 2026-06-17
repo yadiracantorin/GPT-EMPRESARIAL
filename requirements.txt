@@ -1,0 +1,22 @@
+# BizGPT - Dependencias
+# Instalar con: pip install -r requirements.txt
+
+# Interfaz gráfica
+PyQt6>=6.4.0
+
+# Procesamiento de PDFs (instala al menos uno)
+PyPDF2>=3.0.0
+pypdf>=3.0.0
+pdfplumber>=0.9.0
+
+# Motor de IA local (GGUF models)
+llama-cpp-python>=0.2.0
+
+# Búsqueda semántica (opcional pero recomendado)
+sentence-transformers>=2.2.0
+
+# Utilidades del sistema
+psutil>=5.9.0
+
+# Para compilar a .exe
+pyinstaller>=6.0.0
